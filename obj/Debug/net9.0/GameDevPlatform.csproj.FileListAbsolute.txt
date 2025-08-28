@@ -1,0 +1,14 @@
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\bin\Debug\net9.0\GameDevPlatform.exe
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\bin\Debug\net9.0\GameDevPlatform.deps.json
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\bin\Debug\net9.0\GameDevPlatform.runtimeconfig.json
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\bin\Debug\net9.0\GameDevPlatform.dll
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\bin\Debug\net9.0\GameDevPlatform.pdb
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\obj\Debug\net9.0\GameDevPlatform.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\obj\Debug\net9.0\GameDevPlatform.AssemblyInfoInputs.cache
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\obj\Debug\net9.0\GameDevPlatform.AssemblyInfo.cs
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\obj\Debug\net9.0\GameDevPlatform.csproj.CoreCompileInputs.cache
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\obj\Debug\net9.0\GameDevPlatform.dll
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\obj\Debug\net9.0\refint\GameDevPlatform.dll
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\obj\Debug\net9.0\GameDevPlatform.pdb
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\obj\Debug\net9.0\GameDevPlatform.genruntimeconfig.cache
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\obj\Debug\net9.0\ref\GameDevPlatform.dll

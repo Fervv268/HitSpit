@@ -1,0 +1,2 @@
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\bin\Release\net9.0\win-x64\publish\GameDevPlatform.pdb
+C:\Users\xpini\Desktop\ProUp\GameDevPlatform\bin\Release\net9.0\win-x64\publish\GameDevPlatform.exe
